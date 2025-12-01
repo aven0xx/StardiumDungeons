@@ -23,3 +23,4 @@ Le plugin conserve en YAML le statut de l'instance et l'enregistre. L'InstanceMa
 
 La classe PlayerManager empêche le joueur de toute commande sauf la commande /dungeon leave pour quitter le donjon actuel et être retéléporté au Spawn des Donjons 
 
+Le instance manager peut aussi adapté les différent spawn de mob en fonction du nombre de joueur présent
